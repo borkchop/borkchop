@@ -2,6 +2,10 @@
 
 Co-founder and CEO of [Holos](https://holos.io). On the side, I write Lean 4 proofs in complexity theory, as steps toward P vs NP. Only machine-checked results count.
 
+## cslib-frontier: general-clock bridge (merged)
+
+[cslib-community/cslib-frontier#11289](https://github.com/cslib-community/cslib-frontier/pull/11289), merged 5 December 2026. A Lean bridge from Mathlib TM2 machine runs to CSLib's time and space classes, for any time bound. It is part of Erik Demaine's [#8457](https://github.com/cslib-community/cslib-frontier/issues/8457) plan for connecting CSLib and OpenAI's Weak ETH formalizations. Thanks to Samuel Schlesinger for review and the final cleanup.
+
 ## Palomar: The textbook Weak ETH implies OpenAI's multitape WeakETH
 
 Registered 3 December 2026 as [PALOMAR-2026-12-03-000020](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000020&version=1).
