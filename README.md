@@ -9,14 +9,14 @@ I contribute to [cslib-community/cslib-frontier](https://github.com/cslib-commun
 **Merged**
 - [#11289](https://github.com/cslib-community/cslib-frontier/pull/11289): general-clock bridge from Mathlib TM2 machine runs to CSLib's time and space classes, for any time bound (part of #8457).
 - [#13469](https://github.com/cslib-community/cslib-frontier/pull/13469): bound the width-3 sparsification schedule base by 256 log n.
+- [#13513](https://github.com/cslib-community/cslib-frontier/pull/13513): semantic ΣΠΣ size of the bit pigeonhole principle.
 - [#13777](https://github.com/cslib-community/cslib-frontier/pull/13777): CNF clauses on wrapped de Bruijn successor triples (part of #8457).
+- [#13878](https://github.com/cslib-community/cslib-frontier/pull/13878): arbitrary-density bound of Appendix D.3 for declared k-CNF, a step toward Theorem 1.1 of OpenAI's Weak ETH work.
 - [#13898](https://github.com/cslib-community/cslib-frontier/pull/13898): CNF model count under sign flips and variable-disjoint conjuncts.
+- [#13947](https://github.com/cslib-community/cslib-frontier/pull/13947): polynomial-time encoded de Bruijn CNF callback (part of #8457).
 
 **In review**
-- [#13947](https://github.com/cslib-community/cslib-frontier/pull/13947): polynomial-time encoded de Bruijn CNF callback (part of #8457).
-- [#13878](https://github.com/cslib-community/cslib-frontier/pull/13878): arbitrary-density bound of Appendix D.3 for declared k-CNF, a step toward Theorem 1.1 of OpenAI's Weak ETH work.
-- [#14029](https://github.com/cslib-community/cslib-frontier/pull/14029): Theorem 1.1 at bounded clause density, stacked on #13878; together they give the Appendix D bound.
-- [#13513](https://github.com/cslib-community/cslib-frontier/pull/13513): semantic ΣΠΣ size of the bit pigeonhole principle.
+- [#14029](https://github.com/cslib-community/cslib-frontier/pull/14029): Theorem 1.1 at bounded clause density, completing the Appendix D bound alongside #13878.
 - [#13922](https://github.com/cslib-community/cslib-frontier/pull/13922): degree at most 2 over Z/6 does not weakly represent OR on 21 variables.
 - [#13879](https://github.com/cslib-community/cslib-frontier/pull/13879), [#13881](https://github.com/cslib-community/cslib-frontier/pull/13881), [#13908](https://github.com/cslib-community/cslib-frontier/pull/13908): MCSP hashing, communication rank, and polynomial-time roots.
 
