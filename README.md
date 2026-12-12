@@ -4,22 +4,27 @@ Co-founder and CEO of [Holos](https://holos.io). On the side, I write Lean 4 pro
 
 ## cslib-frontier
 
-I contribute to [cslib-community/cslib-frontier](https://github.com/cslib-community/cslib-frontier), including pieces of Erik Demaine's [#8457](https://github.com/cslib-community/cslib-frontier/issues/8457) plan (a formal PCP theorem and the bridge between CSLib and OpenAI's Weak ETH formalizations). Thanks to Samuel Schlesinger and Phillipp Schoppmann for careful reviews.
+I contribute to [cslib-community/cslib-frontier](https://github.com/cslib-community/cslib-frontier): 25 merged PRs so far, including pieces of Erik Demaine's [#8457](https://github.com/cslib-community/cslib-frontier/issues/8457) plan (a formal PCP theorem and the bridge between CSLib and OpenAI's Weak ETH formalizations). Thanks to Samuel Schlesinger and Phillipp Schoppmann for careful reviews.
 
-**Merged**
-- [#11289](https://github.com/cslib-community/cslib-frontier/pull/11289): general-clock bridge from Mathlib TM2 machine runs to CSLib's time and space classes, for any time bound (part of #8457).
-- [#13469](https://github.com/cslib-community/cslib-frontier/pull/13469): bound the width-3 sparsification schedule base by 256 log n.
-- [#13513](https://github.com/cslib-community/cslib-frontier/pull/13513): semantic ΣΠΣ size of the bit pigeonhole principle.
-- [#13777](https://github.com/cslib-community/cslib-frontier/pull/13777): CNF clauses on wrapped de Bruijn successor triples (part of #8457).
-- [#13878](https://github.com/cslib-community/cslib-frontier/pull/13878): arbitrary-density bound of Appendix D.3 for declared k-CNF, a step toward Theorem 1.1 of OpenAI's Weak ETH work.
-- [#13881](https://github.com/cslib-community/cslib-frontier/pull/13881): communication rank.
-- [#13898](https://github.com/cslib-community/cslib-frontier/pull/13898): CNF model count under sign flips and variable-disjoint conjuncts.
-- [#13947](https://github.com/cslib-community/cslib-frontier/pull/13947): polynomial-time encoded de Bruijn CNF callback (part of #8457).
+**Selected merged work**
+- [#11289](https://github.com/cslib-community/cslib-frontier/pull/11289): general-clock bridge from Mathlib TM2 runs to CSLib's time and space classes (part of #8457).
+- [#13878](https://github.com/cslib-community/cslib-frontier/pull/13878), [#14029](https://github.com/cslib-community/cslib-frontier/pull/14029): the Appendix D bound for k-CNF, giving Theorem 1.1 of OpenAI's Weak ETH work at bounded clause density.
+- [#13777](https://github.com/cslib-community/cslib-frontier/pull/13777), [#13947](https://github.com/cslib-community/cslib-frontier/pull/13947): CNF clauses on wrapped de Bruijn successor triples and a polynomial-time encoded CNF callback (part of #8457).
+- [#13512](https://github.com/cslib-community/cslib-frontier/pull/13512), [#13513](https://github.com/cslib-community/cslib-frontier/pull/13513), [#11755](https://github.com/cslib-community/cslib-frontier/pull/11755): semantic ΣΠΣ-PC, including the size of the bit pigeonhole principle ([#10775](https://github.com/cslib-community/cslib-frontier/issues/10775)).
+- [#13881](https://github.com/cslib-community/cslib-frontier/pull/13881): polynomial matrix rank by monomial parts.
+- [#13908](https://github.com/cslib-community/cslib-frontier/pull/13908): sorted-search membership by binary search.
+
+**Mod-6 weak OR**
+
+How many variables can a low-degree polynomial over Z/6 weakly represent OR on? [#13922](https://github.com/cslib-community/cslib-frontier/pull/13922) (merged) bounds degree 2 at 20 variables. A follow-up with 25 Lean-verified theorems extends this to general degree d:
+- arity bounds for every degree, with sharper bounds at degrees 2, 3 and 4;
+- an exact cutoff of 27 for cubics whose values depend only on Hamming weight;
+- for general degree d, obstructions from Walsh covering, dual covering, pairwise zeros and binary zero subspaces;
+- explicit constructions showing where these methods stop.
 
 **In review**
-- [#14029](https://github.com/cslib-community/cslib-frontier/pull/14029): Theorem 1.1 at bounded clause density, completing the Appendix D bound alongside #13878.
-- [#13922](https://github.com/cslib-community/cslib-frontier/pull/13922): degree at most 2 over Z/6 does not weakly represent OR on 21 variables.
-- [#13879](https://github.com/cslib-community/cslib-frontier/pull/13879), [#13908](https://github.com/cslib-community/cslib-frontier/pull/13908): MCSP hashing and polynomial-time roots.
+- [#13879](https://github.com/cslib-community/cslib-frontier/pull/13879): ExpanderWalkHash and sharp magnification.
+- [#13914](https://github.com/cslib-community/cslib-frontier/pull/13914): size-one =₂/OR₃ matchgate bases force 7 = 0.
 
 ## Palomar: The textbook Weak ETH implies OpenAI's multitape WeakETH
 
