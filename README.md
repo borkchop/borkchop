@@ -24,6 +24,8 @@ How many variables can a low-degree polynomial over Z/6 weakly represent OR on? 
 - for general degree d, obstructions from Walsh covering, dual covering, pairwise zeros and binary zero subspaces, plus explicit constructions showing where these methods stop;
 - the asymptotic general-degree lower bound.
 
+Standalone repo: [borkchop/mod6-weak-or](https://github.com/borkchop/mod6-weak-or), a Lean 4 proof that when q is linear, weak OR pairs over Z/6 number at most 6d+1, with the supporting even-cube and count-vector lemmas. Builds on Mathlib only.
+
 ## Palomar: The textbook Weak ETH implies OpenAI's multitape WeakETH
 
 Registered 3 December 2026 as [PALOMAR-2026-12-03-000020](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000020&version=1).
