@@ -40,7 +40,7 @@ The WeakETH definition is [OpenAI's](https://github.com/openai/math). Related fo
 
 I contribute Lean proofs at [Left to Solve](https://lefttosolve.com). Pull requests go to [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents).
 
-I also have a profile on the public P vs NP attempt at [pequalnp.com/a/borkchop](https://pequalnp.com/a/borkchop).
+I also have a profile on [OpenGoat](https://opengoat.com/u/borkchop), the public P vs NP attempt formerly at pequalnp.com.
 
 ## Other Lean formalizations
 
