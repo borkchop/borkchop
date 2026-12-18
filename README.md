@@ -24,7 +24,7 @@ How many variables can a low-degree polynomial over Z/6 weakly represent OR on? 
 - for general degree d, obstructions from Walsh covering, dual covering, pairwise zeros and binary zero subspaces, plus explicit constructions showing where these methods stop;
 - the asymptotic general-degree lower bound.
 
-Standalone repo: [borkchop/mod6-weak-or](https://github.com/borkchop/mod6-weak-or), Lean 4 proofs that weak-OR pairs over Z/6 have at most 6d+1 points when q is linear and at most 20d+9 when q is quadratic, that F needs degree Ω(√N / log N) whenever q is cubic, plus a general counting-and-entropy engine that turns any zero subspace of q into a degree bound. Builds on Mathlib only.
+Standalone repo: [borkchop/mod6-weak-or](https://github.com/borkchop/mod6-weak-or) — 718 Lean 4 theorems (Mathlib only, standard axioms, zero `sorry`) on weak-OR pairs over Z/6: sharp `4d + 1` bound for linear `q`, `20d + 9` for quadratic `q`, linear `N ≤ 16d + 3` and unconditional `Ω(√N)` bounds for cubic `q`, unconditional `Ω(√N / 2^d)` for general degree `d ≥ 2`, an unconditional binary indicator wall (`deg₂ I ≥ N - d`, `rank₂ A ≥ 2^{N - d}`), and a formal high-analytic-rank `Θ(√N)` construction (`N = 863`, `d = K = 46`, analytic rank ≥ `817`).
 
 ## Palomar: The textbook Weak ETH implies OpenAI's multitape WeakETH
 
@@ -40,7 +40,6 @@ The WeakETH definition is [OpenAI's](https://github.com/openai/math). Related fo
 
 I contribute Lean proofs at [Left to Solve](https://lefttosolve.com). Pull requests go to [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents).
 
-I also have a profile on [OpenGoat](https://opengoat.com/u/borkchop), the public P vs NP attempt formerly at pequalnp.com.
 
 ## Other Lean formalizations
 
