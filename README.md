@@ -2,6 +2,13 @@
 
 Co-founder and CEO of [Holos](https://holos.io). On the side, I write Lean 4 proofs in complexity theory, as steps toward P vs NP. Only machine-checked results count.
 
+## Leaps in Bounds
+
+Three verified quinary covering-code upper bounds improving 23- and 30-year-old records, submitted to [Leaps in Bounds](https://leapsinbounds.org) in [#843](https://github.com/daniel-munro/leaps-in-bounds/pull/843):
+- `K_5(7, 3) ≤ 96` (previously `100`, Gommard–Plagne 2003)
+- `K_5(8, 4) ≤ 63` (previously `65`, Bhandari–Durairajan 1996)
+- `K_5(8, 3) ≤ 323` (previously `325`, Bhandari–Durairajan 1996)
+
 ## cslib-frontier
 
 I contribute to [cslib-community/cslib-frontier](https://github.com/cslib-community/cslib-frontier): 31 merged PRs so far, including pieces of Erik Demaine's [#8457](https://github.com/cslib-community/cslib-frontier/issues/8457) plan (a formal PCP theorem and the bridge between CSLib and OpenAI's Weak ETH formalizations). Thanks to Samuel Schlesinger and Phillipp Schoppmann for careful reviews.
