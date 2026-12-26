@@ -9,6 +9,11 @@ Three machine-verified quinary covering-code upper bounds breaking 23- and 30-ye
 - [`K_5(8, 4) ≤ 63`](https://leapsinbounds.org/constants/covering-code-5-8-4/) (previously `65`, Bhandari–Durairajan 1996)
 - [`K_5(8, 3) ≤ 323`](https://leapsinbounds.org/constants/covering-code-5-8-3/) (previously `325`, Bhandari–Durairajan 1996)
 
+## Knuth TAOCP Vol. 4A, Ex. 225 (`SB(m, 3)`)
+
+Machine-checked Lean 4 proof (zero `sorry`, standard axioms only) that the three-dimensional save-or-bump digraph `SB(m, 3)` is Hamiltonian for every `m > 1`, solving Donald Knuth's open 2011 exercise from *The Art of Computer Programming*, Vol. 4A, Section 7.2.1.1 ([#229](https://github.com/borkchop/mod6-weak-or/pull/229), [proof write-up](https://github.com/borkchop/mod6-weak-or/blob/main/experiments/knuth_ex225/PROOF.md)):
+- Theorem `KnuthEx225.sb3_hamiltonian`: explicit `m^3 → m^2 → m` cycle reduction covering all even `m ≥ 2` and all odd `m ≥ 3`.
+
 ## cslib-frontier
 
 I contribute to [cslib-community/cslib-frontier](https://github.com/cslib-community/cslib-frontier): 31 merged PRs so far, including pieces of Erik Demaine's [#8457](https://github.com/cslib-community/cslib-frontier/issues/8457) plan (a formal PCP theorem and the bridge between CSLib and OpenAI's Weak ETH formalizations). Thanks to Samuel Schlesinger and Phillipp Schoppmann for careful reviews.
