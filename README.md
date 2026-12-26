@@ -4,7 +4,7 @@ Co-founder and CEO of [Holos](https://holos.io). On the side, I write Lean 4 pro
 
 ## Leaps in Bounds
 
-Three machine-verified quinary covering-code upper bounds improving 23- and 30-year-old records, merged in [Leaps in Bounds](https://leapsinbounds.org) ([#843](https://github.com/daniel-munro/leaps-in-bounds/pull/843)):
+Three machine-verified quinary covering-code upper bounds breaking 23- and 30-year-old records, merged in [Leaps in Bounds](https://leapsinbounds.org) ([#843](https://github.com/daniel-munro/leaps-in-bounds/pull/843)):
 - [`K_5(7, 3) ≤ 96`](https://leapsinbounds.org/constants/covering-code-5-7-3/) (previously `100`, Gommard–Plagne 2003)
 - [`K_5(8, 4) ≤ 63`](https://leapsinbounds.org/constants/covering-code-5-8-4/) (previously `65`, Bhandari–Durairajan 1996)
 - [`K_5(8, 3) ≤ 323`](https://leapsinbounds.org/constants/covering-code-5-8-3/) (previously `325`, Bhandari–Durairajan 1996)
