@@ -9,7 +9,7 @@ Three machine-verified quinary covering-code upper bounds breaking 23- and 30-ye
 - [`K_5(8, 4) ≤ 63`](https://leapsinbounds.org/constants/covering-code-5-8-4/) (previously `65`, Bhandari–Durairajan 1996)
 - [`K_5(8, 3) ≤ 323`](https://leapsinbounds.org/constants/covering-code-5-8-3/) (previously `325`, Bhandari–Durairajan 1996)
 
-## Beating DeepMind's AlphaDev sorting kernels record
+## Beating Google DeepMind's AlphaDev sorting kernels record
 
 Branchless x86-64 kernels that sort 6, 7 and 8 integers in fewer instructions than DeepMind's AlphaDev (Nature 2023), in the same instruction model: [borkchop/shorter-sort-kernels](https://github.com/borkchop/shorter-sort-kernels).
 - Sort6: 56 instructions (AlphaDev 57), also about 8% lower latency
