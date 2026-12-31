@@ -9,6 +9,15 @@ Three machine-verified quinary covering-code upper bounds breaking 23- and 30-ye
 - [`K_5(8, 4) ≤ 63`](https://leapsinbounds.org/constants/covering-code-5-8-4/) (previously `65`, Bhandari–Durairajan 1996)
 - [`K_5(8, 3) ≤ 323`](https://leapsinbounds.org/constants/covering-code-5-8-3/) (previously `325`, Bhandari–Durairajan 1996)
 
+## Beating DeepMind's AlphaDev sorting kernels record
+
+Branchless x86-64 kernels that sort 6, 7 and 8 integers in fewer instructions than DeepMind's AlphaDev (Nature 2023), in the same instruction model: [borkchop/shorter-sort-kernels](https://github.com/borkchop/shorter-sort-kernels).
+- Sort6: 56 instructions (AlphaDev 57), also about 8% lower latency
+- Sort7: 73 (AlphaDev 76), shorter but slower
+- Sort8: 90 (AlphaDev 91), also about 2% faster
+
+Each kernel is checked on every input ordering, ties included, by independent simulators and on real hardware.
+
 ## Knuth TAOCP Vol. 4A, Ex. 225 (`SB(m, 3)`)
 
 Machine-checked Lean 4 proof (zero `sorry`, standard axioms only) that the three-dimensional save-or-bump digraph `SB(m, 3)` is Hamiltonian for every `m > 1`, solving Donald Knuth's open 2011 exercise from *The Art of Computer Programming*, Vol. 4A, Section 7.2.1.1 ([#229](https://github.com/borkchop/mod6-weak-or/pull/229), [proof write-up](https://github.com/borkchop/mod6-weak-or/blob/main/experiments/knuth_ex225/PROOF.md)):
