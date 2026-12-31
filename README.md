@@ -1,6 +1,6 @@
 # Dan Borkhus
 
-Co-founder and CEO of [Holos](https://holos.io). On the side, I write Lean 4 proofs in complexity theory, as steps toward P vs NP. Only machine-checked results count.
+Co-founder and CEO of [Holos](https://holos.io). On the side, I go after math and algorithm records with AI agents. That includes sorting kernels shorter than Google DeepMind's AlphaDev, covering-code bounds that stood for decades, and Lean 4 proofs toward P vs NP. Only machine-checked results count.
 
 ## Leaps in Bounds
 
