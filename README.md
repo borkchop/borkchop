@@ -17,7 +17,7 @@ Branchless and branching x86-64 kernels that sort small arrays in fewer instruct
 - Sort7: 73 (AlphaDev 76) for fewest instructions but slower, or 74 at about AlphaDev's speed
 - Sort8: 90 (AlphaDev 91), also about 2% faster
 
-Each kernel is checked on every input ordering, ties included, by independent simulators and on real hardware.
+Each kernel is checked on every input ordering, ties included, by independent simulators and on real hardware, and [proved correct in Lean 4](https://github.com/borkchop/shorter-sort-kernels/tree/main/lean) for every signed 32-bit input (zero `sorry`, no `native_decide`, standard axioms only).
 
 ## Knuth TAOCP Vol. 4A, Ex. 225 (`SB(m, 3)`)
 
