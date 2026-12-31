@@ -11,7 +11,7 @@ Three machine-verified quinary covering-code upper bounds breaking 23- and 30-ye
 
 ## Beating Google DeepMind's AlphaDev sorting kernels record
 
-Branchless x86-64 kernels that sort 6, 7 and 8 integers in fewer instructions than DeepMind's AlphaDev (Nature 2023), in the same instruction model: [borkchop/shorter-sort-kernels](https://github.com/borkchop/shorter-sort-kernels).
+Branchless x86-64 kernels that sort 6, 7 and 8 integers in fewer instructions than DeepMind's AlphaDev (Nature 2023), in the same instruction model: [borkchop/shorter-sort-kernels](https://github.com/borkchop/shorter-sort-kernels) (DOI [10.5281/zenodo.25848183](https://doi.org/10.5281/zenodo.25848183)).
 - Sort6: 56 instructions (AlphaDev 57), also about 8% lower latency
 - Sort7: 73 (AlphaDev 76) for fewest instructions but slower, or 74 at about AlphaDev's speed
 - Sort8: 90 (AlphaDev 91), also about 2% faster
