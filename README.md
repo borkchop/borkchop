@@ -24,6 +24,13 @@ Each kernel is checked on every input ordering, ties included, by independent si
 Machine-checked Lean 4 proof (zero `sorry`, standard axioms only) that the three-dimensional save-or-bump digraph `SB(m, 3)` is Hamiltonian for every `m > 1`, solving Donald Knuth's open 2011 exercise from *The Art of Computer Programming*, Vol. 4A, Section 7.2.1.1 ([#229](https://github.com/borkchop/mod6-weak-or/pull/229), [proof write-up](https://github.com/borkchop/mod6-weak-or/blob/main/experiments/knuth_ex225/PROOF.md)):
 - Theorem `KnuthEx225.sb3_hamiltonian`: explicit `m^3 → m^2 → m` cycle reduction covering all even `m ≥ 2` and all odd `m ≥ 3`.
 
+## Average-case canonization of alternating forms over F₂
+
+Paper, code, data and Lean: [borkchop/alternating-form-canonization](https://github.com/borkchop/alternating-form-canonization) (DOI [10.5281/zenodo.25862842](https://doi.org/10.5281/zenodo.25862842), submitted to ECCC).
+- A deterministic polynomial-time canonizer for binary middle-degree alternating forms under GL(2d,2), and a companion under Sp(2d,2), that works on a 1 − o(1) fraction of inputs
+- Independent audits with zero mismatches across 48,776 comparisons, plus an exhaustive check of all 16,384 forms at d = 3
+- Core transport and uniqueness lemmas in Lean 4 (zero `sorry`, standard axioms only)
+
 ## cslib-frontier
 
 I contribute to [cslib-community/cslib-frontier](https://github.com/cslib-community/cslib-frontier): 31 merged PRs so far, including pieces of Erik Demaine's [#8457](https://github.com/cslib-community/cslib-frontier/issues/8457) plan (a formal PCP theorem and the bridge between CSLib and OpenAI's Weak ETH formalizations). Thanks to Samuel Schlesinger and Phillipp Schoppmann for careful reviews.
